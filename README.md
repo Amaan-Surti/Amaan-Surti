@@ -11,7 +11,7 @@ Final-year Computer Science student at Navrachana University (Vadodara, India), 
 | [Gujarati math solver](https://github.com/Amaan-Surti/gujarati-math-solver) | Reads and solves handwritten Gujarati-numeral equations; CNNs trained from scratch in PyTorch | 99.4% test accuracy, built in 20 hours |
 | [Salvus](https://github.com/Amaan-Surti/salvus) | Real-time CCTV safety monitor: falls, weapons, fire, fights, silent distress gestures (YOLOv8, MediaPipe, Flask-SocketIO, React) | Multi-camera, one thread per stream; custom weapon and fire detectors |
 | [News Monitor](https://github.com/Amaan-Surti/news-monitor) | Semantic news feed over 45 sources, team project (MiniLM embeddings, Next.js, MongoDB, Redis) | Topic accuracy 90.6% (from 25.6%), search MRR 0.903 vs 0.677 keyword-only |
-| AlgaeVision (research, 6-person team) | Instance segmentation and counting of dense microalgae micrographs (YOLOv11-seg, tiling, Jetson Nano). Code private until our papers are published | mask mAP@50 0.591 → 0.929 |
+| AlgaeVision (research, 6-person team) | Instance segmentation and counting of dense microalgae micrographs (YOLOv11-seg, tiling, Jetson Nano). Code private until our papers are published | mask mAP@50 0.591 → 0.944 |
 
 **Work:** Software Engineer Intern at Jyoti Ltd. (Next.js, TypeScript, Prisma, Oracle): enterprise approval-workflow apps, load-tested to 352 req/s with zero errors.
 
