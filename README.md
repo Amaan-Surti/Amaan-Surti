@@ -17,4 +17,4 @@ Final-year Computer Science student at Navrachana University (Vadodara, India), 
 
 **Tools:** Python · PyTorch · scikit-learn · LightGBM · OpenCV · YOLO · FastAPI · React · Next.js · TypeScript · Docker · AWS
 
-[LinkedIn](https://www.linkedin.com/in/amaan-surti-14b072206/) · amaans007a1@gmail.com
+[Portfolio](https://amaansurti.com) · [Resume](https://amaansurti.com/resume/Amaan_Surti_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/amaan-surti-14b072206/) · amaans007a1@gmail.com
